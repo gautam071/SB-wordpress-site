@@ -1,0 +1,278 @@
+<!-- Shop - Towel Collections -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout | Supri's Boutique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-dim": "#535442",
+                        "inverse-on-surface": "#9e9c9c",
+                        "on-tertiary-container": "#5c5d4a",
+                        "tertiary-fixed": "#f5f5dc",
+                        "on-primary-container": "#525151",
+                        "secondary-container": "#ffe088",
+                        "on-primary-fixed": "#403f3f",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#323233",
+                        "surface": "#fcf9f8",
+                        "on-secondary-fixed": "#4e3d00",
+                        "error-dim": "#4e0309",
+                        "primary-dim": "#535252",
+                        "on-error-container": "#752121",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "surface-dim": "#dbdad9",
+                        "error": "#9f403d",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "primary-fixed": "#e5e2e1",
+                        "inverse-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#666854",
+                        "tertiary-fixed-dim": "#e7e7ce",
+                        "on-surface-variant": "#5f5f5f",
+                        "surface-container": "#f0eded",
+                        "inverse-surface": "#0e0e0e",
+                        "secondary": "#745c00",
+                        "error-container": "#fe8983",
+                        "on-primary": "#faf7f6",
+                        "on-tertiary-fixed": "#494b39",
+                        "surface-variant": "#e4e2e2",
+                        "on-secondary-container": "#644f00",
+                        "on-error": "#fff7f6",
+                        "secondary-dim": "#665100",
+                        "surface-container-high": "#eae8e7",
+                        "on-secondary": "#fff8ef",
+                        "outline-variant": "#b2b2b1",
+                        "on-tertiary": "#fbfae1",
+                        "on-background": "#323233",
+                        "tertiary-container": "#f5f5dc",
+                        "primary-container": "#e5e2e1",
+                        "secondary-fixed-dim": "#f8d056",
+                        "background": "#fcf9f8",
+                        "surface-container-highest": "#e4e2e2",
+                        "outline": "#7b7b7a",
+                        "tertiary": "#5f604d",
+                        "primary": "#5f5e5e",
+                        "surface-bright": "#fcf9f8",
+                        "secondary-fixed": "#ffe088",
+                        "surface-tint": "#5f5e5e",
+                        "surface-container-low": "#f6f3f2",
+                        "on-secondary-fixed-variant": "#705900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3 { font-family: 'Noto Serif', serif; }
+        input:focus { outline: none; border-bottom-color: #745c00 !important; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- Top Navigation (Shell Implementation) -->
+<!-- Suppressing standard Nav Links for Focused Checkout Flow -->
+<header class="fixed top-0 w-full z-50 glass-nav">
+<div class="flex justify-between items-center px-8 py-6 w-full max-w-[1920px] mx-auto">
+<a class="text-2xl font-bold font-['Noto_Serif'] text-stone-900 tracking-tight scale-102 active:scale-98 transition-transform" href="index.html">
+                Supri's Boutique
+            </a>
+<div class="flex items-center gap-4">
+<span class="font-['Manrope'] uppercase tracking-widest text-[10px] text-stone-500">Secure Checkout</span>
+<span class="material-symbols-outlined text-stone-700" data-icon="lock">lock</span>
+</div>
+</div>
+</header>
+<main class="min-h-screen pt-28 pb-16 px-6 md:px-12 max-w-[1440px] mx-auto">
+<div class="flex flex-col lg:flex-row gap-16">
+<!-- Left Column: Checkout Forms -->
+<div class="flex-1 space-y-16">
+<!-- Contact Information -->
+<section>
+<div class="flex justify-between items-end mb-8">
+<h2 class="text-3xl font-normal text-stone-900">Contact Information</h2>
+<p class="font-['Manrope'] text-[10px] uppercase tracking-widest text-stone-500">Already have an account? <span class="text-stone-900 font-bold underline cursor-pointer">Login</span></p>
+</div>
+<div class="grid grid-cols-1 gap-8">
+<div class="relative">
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" id="email" placeholder="Email Address" type="email"/>
+</div>
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 rounded-none border-stone-300 text-stone-800 focus:ring-0" id="newsletter" type="checkbox"/>
+<label class="font-['Manrope'] text-xs text-stone-500" for="newsletter">Email me with news and offers</label>
+</div>
+</div>
+</section>
+<!-- Shipping Address -->
+<section>
+<h2 class="text-3xl font-normal text-stone-900 mb-8">Shipping Address</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="First Name" type="text"/>
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="Last Name" type="text"/>
+<div class="md:col-span-2">
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="Address" type="text"/>
+</div>
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="Apartment, suite, etc. (optional)" type="text"/>
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="Postal Code" type="text"/>
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="City" type="text"/>
+<select class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 text-stone-400 font-['Manrope']">
+<option>United States</option>
+<option>United Kingdom</option>
+<option>France</option>
+<option>Italy</option>
+</select>
+</div>
+</section>
+<!-- Payment Method -->
+<section>
+<h2 class="text-3xl font-normal text-stone-900 mb-8">Payment</h2>
+<div class="space-y-4">
+<!-- Credit Card Option (Selected) -->
+<div class="border border-stone-800 p-6 bg-surface-container-lowest">
+<div class="flex justify-between items-center mb-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-900" data-icon="credit_card">credit_card</span>
+<span class="font-['Manrope'] font-bold text-sm tracking-wide uppercase">Credit Card</span>
+</div>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-stone-400" data-icon="payments">payments</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
+<div class="md:col-span-2">
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="Card Number" type="text"/>
+</div>
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="Expiration Date (MM/YY)" type="text"/>
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope']" placeholder="Security Code" type="text"/>
+</div>
+</div>
+<!-- Other Payment Options -->
+<div class="border border-outline-variant p-6 flex justify-between items-center cursor-pointer hover:bg-white transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-400" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-['Manrope'] text-sm tracking-wide text-stone-500 uppercase">PayPal</span>
+</div>
+<span class="material-symbols-outlined text-stone-300" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</div>
+</section>
+<div class="pt-8">
+<button class="w-full md:w-auto bg-primary text-on-primary font-['Manrope'] uppercase tracking-[0.2em] text-xs font-bold px-12 py-6 scale-102 hover:bg-primary-dim active:scale-98 transition-all">
+                        Complete Purchase
+                    </button>
+</div>
+</div>
+<!-- Order Summary -->
+<div class="lg:w-[450px]">
+<div class="bg-surface-container-low p-8 lg:p-12 sticky top-32">
+<h3 class="text-2xl mb-10 font-normal">Order Summary</h3>
+<!-- Line Items -->
+<div class="space-y-8 mb-10">
+<!-- Item 1 -->
+<div class="flex gap-6 items-center">
+<div class="relative h-24 w-20 flex-shrink-0 bg-white">
+<img alt="luxury signature bath towel set" class="h-full w-full object-cover" data-alt="close-up of high-quality cream-colored cashmere sweater texture hanging in a minimalist boutique setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH7AXsCxbFlSkloVcCv_exVsDJx7uIpGw-Jixj78IzQ1ihSqOcAwJ2Zsaem3wCiJCx1guz_pPtXVj0TGHiBFZSgiDSribvkUb-2rId3ZlWDHNVAaMQaUEWzrX3-vfdOHXRL1helz1YyiH6Vhp3VHcAQQWpxO17Z3yvPWQ-mIvuyFg3HMazDE_McFx7M6grDvKluBs0bBAPRXGld2tZz6XlNE3KWY896vA8UJnbYAlMJ38z73yqEfhnQl2ZRNCkKAHPIBPrUszxVmk"/>
+<span class="absolute -top-2 -right-2 bg-primary text-on-primary w-5 h-5 flex items-center justify-center text-[10px] font-bold">1</span>
+</div>
+<div class="flex-1"><h4 class="font-['Noto_Serif'] text-sm font-bold text-stone-900">Signature Bath Towel Set</h4>
+<p class="font-['Manrope'] text-[10px] uppercase tracking-widest text-stone-500 mt-1">Stone / Set of 4</p></div>
+<span class="font-['Manrope'] text-sm text-stone-900">$420.00</span>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-6 items-center">
+<div class="relative h-24 w-20 flex-shrink-0 bg-white">
+<img alt="waffle weave hand towel" class="h-full w-full object-cover" data-alt="elegant silk pleated skirt in deep charcoal gray draped over a simple wooden stand with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHCBS_MPP2qtavvNz_nSIFn6ryuwqi60iXAKF65fGpGmCTJiR9lz8PCK6HC5VZcnbvC8-_ynFBGg0RgTETfL2Q7AoFNhEIne3TAnaDGYfkIIkkKgVdr3i0HZ_53VqTONHRATt23Rn2puBIfzQ9VO-_XwseI-xhn_WygahITbnzS5AHNDkNI0fR5SlSXYo5i_UUeaTr7Y-OQ6F9gLlMfG2HN6wvcKup4o6nmtz2moce0CbyISWyT18lkgZLg9LtRlGvJ4Giih0BcuA"/>
+<span class="absolute -top-2 -right-2 bg-primary text-on-primary w-5 h-5 flex items-center justify-center text-[10px] font-bold">1</span>
+</div>
+<div class="flex-1"><h4 class="font-['Noto_Serif'] text-sm font-bold text-stone-900">Waffle Weave Hand Towel</h4>
+<p class="font-['Manrope'] text-[10px] uppercase tracking-widest text-stone-500 mt-1">Ivory / Single</p></div>
+<span class="font-['Manrope'] text-sm text-stone-900">$350.00</span>
+</div>
+</div>
+<!-- Discount Code -->
+<div class="flex gap-4 mb-10">
+<input class="flex-1 bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-3 px-0 focus:ring-0 placeholder-stone-300 font-['Manrope'] text-sm" placeholder="Discount Code" type="text"/>
+<button class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-stone-900 hover:text-secondary transition-colors">Apply</button>
+</div>
+<!-- Pricing Math -->
+<div class="space-y-4 border-t border-outline-variant/30 pt-8">
+<div class="flex justify-between items-center text-sm">
+<span class="font-['Manrope'] text-stone-500">Subtotal</span>
+<span class="font-['Manrope'] text-stone-900">$770.00</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="font-['Manrope'] text-stone-500">Shipping</span>
+<span class="font-['Manrope'] text-stone-900 uppercase text-[10px] tracking-widest">Calculated at next step</span>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-stone-800">
+<span class="font-['Noto_Serif'] text-lg font-bold">Total</span>
+<div class="text-right">
+<span class="block font-['Manrope'] text-[10px] uppercase text-stone-400 mb-1">USD</span>
+<span class="font-['Noto_Serif'] text-2xl font-bold">$770.00</span>
+</div>
+</div>
+</div>
+<!-- Trust Indicators -->
+<div class="mt-12 space-y-6">
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-stone-900 transition-colors" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<p class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest text-stone-900">Secure Transaction</p>
+<p class="font-['Manrope'] text-[10px] text-stone-400">256-bit SSL encrypted connection</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-stone-900 transition-colors" data-icon="local_shipping">local_shipping</span>
+</div>
+<div>
+<p class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest text-stone-900">White Glove Delivery</p>
+<p class="font-['Manrope'] text-[10px] text-stone-400">Insured shipping on all orders over $500</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (Shell Implementation) -->
+<footer class="w-full border-t border-stone-800 bg-stone-950">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center px-12 py-16 w-full max-w-[1920px] mx-auto">
+<div class="mb-8 md:mb-0">
+<span class="text-xl font-['Noto_Serif'] text-white">Supri's Boutique</span>
+<p class="text-stone-400 font-['Manrope'] text-xs tracking-wide mt-2">© 2024 Supri's Boutique. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-stone-500 hover:text-white font-['Manrope'] text-xs tracking-wide transition-colors" href="#">Shipping</a>
+<a class="text-stone-500 hover:text-white font-['Manrope'] text-xs tracking-wide transition-colors" href="#">Returns</a>
+<a class="text-stone-500 hover:text-white font-['Manrope'] text-xs tracking-wide transition-colors" href="#">Privacy</a>
+<a class="text-stone-500 hover:text-white font-['Manrope'] text-xs tracking-wide transition-colors" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</body></html>

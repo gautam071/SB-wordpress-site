@@ -1,0 +1,278 @@
+<!-- Design System -->
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Supri's Boutique | Bath Collections</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-dim": "#535442",
+                    "inverse-on-surface": "#9e9c9c",
+                    "on-tertiary-container": "#5c5d4a",
+                    "tertiary-fixed": "#f5f5dc",
+                    "on-primary-container": "#525151",
+                    "secondary-container": "#ffe088",
+                    "on-primary-fixed": "#403f3f",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#323233",
+                    "surface": "#fcf9f8",
+                    "on-secondary-fixed": "#4e3d00",
+                    "error-dim": "#4e0309",
+                    "primary-dim": "#535252",
+                    "on-error-container": "#752121",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "surface-dim": "#dbdad9",
+                    "error": "#9f403d",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#666854",
+                    "tertiary-fixed-dim": "#e7e7ce",
+                    "on-surface-variant": "#5f5f5f",
+                    "surface-container": "#f0eded",
+                    "inverse-surface": "#0e0e0e",
+                    "secondary": "#745c00",
+                    "error-container": "#fe8983",
+                    "on-primary": "#faf7f6",
+                    "on-tertiary-fixed": "#494b39",
+                    "surface-variant": "#e4e2e2",
+                    "on-secondary-container": "#644f00",
+                    "on-error": "#fff7f6",
+                    "secondary-dim": "#665100",
+                    "surface-container-high": "#eae8e7",
+                    "on-secondary": "#fff8ef",
+                    "outline-variant": "#b2b2b1",
+                    "on-tertiary": "#fbfae1",
+                    "on-background": "#323233",
+                    "tertiary-container": "#f5f5dc",
+                    "primary-container": "#e5e2e1",
+                    "secondary-fixed-dim": "#f8d056",
+                    "background": "#fcf9f8",
+                    "surface-container-highest": "#e4e2e2",
+                    "outline": "#7b7b7a",
+                    "tertiary": "#5f604d",
+                    "primary": "#5f5e5e",
+                    "surface-bright": "#fcf9f8",
+                    "secondary-fixed": "#ffe088",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-low": "#f6f3f2",
+                    "on-secondary-fixed-variant": "#705900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .tonal-shift { transition: background-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface overflow-x-hidden selection:bg-secondary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-950/80 backdrop-blur-xl border-none">
+<div class="flex justify-between items-center px-8 py-6 w-full max-w-[1920px] mx-auto">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-bold font-['Noto_Serif'] text-stone-900 dark:text-stone-50 tracking-tight" href="bath-home.html">Supri's Bath</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-500 dark:text-stone-400 font-['Manrope'] uppercase tracking-widest text-[10px] hover:text-stone-900 dark:hover:text-stone-50 transition-colors duration-300" href="bath-collections.html">Shop</a>
+<a class="text-stone-900 dark:text-stone-50 font-bold border-b border-stone-800 dark:border-stone-200 pb-1 font-['Manrope'] uppercase tracking-widest text-[10px]" href="bath-collections.html">Collections</a>
+<a class="text-stone-500 dark:text-stone-400 font-['Manrope'] uppercase tracking-widest text-[10px] hover:text-stone-900 dark:hover:text-stone-50 transition-colors duration-300" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-stone-700 dark:text-stone-300 scale-102 active:scale-98 transition-transform">search</button>
+<button class="material-symbols-outlined text-stone-700 dark:text-stone-300 scale-102 active:scale-98 transition-transform" data-icon="shopping_bag">shopping_bag</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 max-w-[1920px] mx-auto">
+<!-- Header Section -->
+<header class="mb-16">
+<p class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary mb-4">The Bath Series</p>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tight text-on-surface">Luxury Linens</h1>
+</header>
+<div class="flex flex-col lg:flex-row gap-16">
+<!-- Sidebar Filter -->
+<aside class="w-full lg:w-64 flex-shrink-0">
+<div class="sticky top-40 space-y-12">
+<!-- Categories -->
+<div>
+<h3 class="font-label text-[11px] font-bold uppercase tracking-widest mb-6 text-on-surface-variant">Categories</h3>
+<ul class="space-y-3">
+<li><a class="text-sm font-medium text-on-surface hover:text-secondary transition-colors block" href="#">Bath Towels</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-secondary transition-colors block" href="#">Hand Towels</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-secondary transition-colors block" href="#">Face Cloths</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-secondary transition-colors block" href="#">Towel Sets</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-secondary transition-colors block" href="#">Bath Sheets</a></li>
+</ul>
+</div>
+<!-- Size -->
+<div>
+<h3 class="font-label text-[11px] font-bold uppercase tracking-widest mb-6 text-on-surface-variant">Standard Sizes</h3>
+<div class="grid grid-cols-2 gap-2">
+<button class="border border-outline-variant/30 py-2 text-[10px] uppercase tracking-tighter hover:bg-on-surface hover:text-surface transition-all">Small</button>
+<button class="border border-outline-variant py-2 text-[10px] uppercase tracking-tighter bg-on-surface text-surface">Medium</button>
+<button class="border border-outline-variant/30 py-2 text-[10px] uppercase tracking-tighter hover:bg-on-surface hover:text-surface transition-all">Large</button>
+<button class="border border-outline-variant/30 py-2 text-[10px] uppercase tracking-tighter hover:bg-on-surface hover:text-surface transition-all">Set</button>
+</div>
+</div>
+<!-- Color -->
+<div>
+<h3 class="font-label text-[11px] font-bold uppercase tracking-widest mb-6 text-on-surface-variant">Texture &amp; Color</h3>
+<div class="flex flex-wrap gap-3">
+<button class="w-6 h-6 bg-[#FFFFFF] border border-outline-variant/30 ring-1 ring-offset-2 ring-outline-variant"></button>
+<button class="w-6 h-6 bg-[#F5F5DC] border border-outline-variant/30"></button>
+<button class="w-6 h-6 bg-[#dbdad9]"></button>
+<button class="w-6 h-6 bg-[#5F5E5E]"></button>
+<button class="w-6 h-6 bg-[#745C00]"></button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<section class="flex-grow">
+<div class="flex justify-between items-end mb-8 border-b border-outline-variant/10 pb-4">
+<span class="font-label text-[10px] uppercase text-on-surface-variant">Showing 12 of 32 designs</span>
+<button class="flex items-center gap-2 font-label text-[10px] uppercase tracking-widest text-on-surface">
+                    Sort by: Material <span class="material-symbols-outlined text-xs">expand_more</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-y-16 gap-x-12">
+<!-- Product Card 1 -->
+<article class="group cursor-pointer" onclick="window.location.href='product-detail.html'">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Close up editorial shot of a thick, ribbed white cotton towel elegantly draped over a wooden rail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIH32KareA0al0jXRRddO-_NiUKmCmn-mK2uz_Fwi8AL0JNn1gVd9pnSgL8gg6DaexfVdYV7tBVHZMk5ur3R8wf1aFm-BD7rnSYnGqhFDD4NvpCKkzEbqxZILRrI1gpQOy94DwtJ5QyMLiwJBFdJtap2DnefS_ascGnziXkFuIx3Vg7tgiWrrAaV_7avtiidiUCluEa17rFckS2LealU5E9i8372_XeJ4zSREaNhDemx2-8JPpcyy4ZRIwtfmwOaNQgagKQIxv2M8"/>
+<div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-10 h-10 bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Bath Towels</p>
+<h3 class="font-headline text-lg font-bold">Ribbed Aegean Cotton Towel</h3>
+<p class="font-body text-sm text-on-surface-variant">$85</p>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="group cursor-pointer" onclick="window.location.href='product-detail.html'">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Stacked set of luxurious dark grey waffle weave towels in a minimalist bathroom setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY-MmXKF7VoCA1mUBrK-tSdSz64sSCshOClBQj89Y2SZP-K190gh3kYLC0_NFD48yTIghoE57Zs9qfwOMCaKqHXhmUeprMo2acBj-V6duyqq92MKrn820b9wPpxs29nVPQGLaXnYsFUqpRI54gMTVRBhDVC8YO2HawV0Zn_sy-hez4hK92YMpcc9GxYXruHbvg1iiTWR_sTPP3kzJyPWwhgL0Nx-j4eP214so1dIMrln70-vj23DJAi5Y3bJyVq94Oj8r0Cjw6CVA"/>
+<div class="absolute top-4 left-4 bg-primary px-3 py-1">
+<span class="font-label text-[9px] uppercase text-on-primary tracking-widest">New Collection</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Bath Sheets</p>
+<h3 class="font-headline text-lg font-bold">Waffle Weave Bath Sheet</h3>
+<p class="font-body text-sm text-on-surface-variant">$110</p>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="group cursor-pointer lg:mt-12">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Editorial photography of a folded set of cream linen hand towels on a stone pedestal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQF3FAp0H12-f6SkCFNVi9gT4vValsPUM0z-RQPwNLjjKIZmfe9vKMwp_1DNLReUIMA6L2IuiT3AIbIVvGxJrnKdq5qBU1SuLbx7I7Bw1873bHmaKrijJCfcHdb4WmNMWHBQIbvz7zsUYD24j50pgggC6wBkhlHNwLkUYahj0nCEK8_FS2vTXRRKRncaJBnG1eu3SAXylYQgX3VI1UHtDGBddSGUCo6rNP1WNxnVDolMnqeq4OMs1-trRf248cwgvtoIZQdLyST2E"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Towel Sets</p>
+<h3 class="font-headline text-lg font-bold">The Essential Guest Set</h3>
+<p class="font-body text-sm text-on-surface-variant">$145</p>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Close up of a textured charcoal face cloth being held by a model with soft focus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtRZiJoPh2ExDVyOaK7gdSOkflgf75CFSOw87ep86I4ChFQR_haKtC4nE3281MBcj-IvcqX_tJ3mhbrRg17ZGSeL6hInuA4PuEGPavFp6acjh3sjpFa7zVG3TdXGh2gTZZ48VF-sAHQF44VyE9QZLtv6AYePo0ZoIzvDOqOxdrTSJQClL3IrvkhA-xo5yIdEF9012ivh6CbCmnq8fkp5JzKts5pj7To6RrhSNtEAVO58Eo_RzxqjKxjlRnBofsjRJhuiUvAMkuIe0"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Face Cloths</p>
+<h3 class="font-headline text-lg font-bold">Silk-Infused Face Cloth</h3>
+<p class="font-body text-sm text-on-surface-variant">$28</p>
+</div>
+</article>
+<!-- Product Card 5 -->
+<article class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Artistic arrangement of neutral toned hand towels folded neatly in a spa-like environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHKddq6KJRIxvmVIEJCGwmDqaSOc2MGAggLcBLU7zFrZcsT2BkXn9Z45s-SN5Bv6fXO1Jo-p1-9z5nX-SFUQCkJOEu5lOJRRQyNellaOoYioXpNSjjxwZOtCjwJ8uCsn8-W0sqHKFeOEAbo5X08Os8V-eotcX8j2rkbqoic029NQrQwulmjkCfGxXbYfTgpoBFTvsDNcUhu_kV-Jp0bjLw8d60gJ-OYeRlLbFIZG_Mn2OOB0Ss8ezfHjFcEyX6T75J1MofTIWXF4g"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Hand Towels</p>
+<h3 class="font-headline text-lg font-bold">Turkish Cotton Hand Towel</h3>
+<p class="font-body text-sm text-on-surface-variant">$45</p>
+</div>
+</article>
+<!-- Product Card 6 -->
+<article class="group cursor-pointer lg:-mt-12">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Full shot of a draped oversized sand-colored towel on a minimalist bench in a bright studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuIVdbp7bkvNYv5zQ94CVYOdREymew2h_9999GOhZnbSZ1BnSgApyJXHEZJsSfmVqxc9TJ02Ek8VC9wd8KJF75DGATrAyxuAZbf3A04zPqblVRLv1YvgmjgbAUP_qwsv-vKOkNzSdPzuQxrzKOnYOT1pQDsATum6yA5qZ31t2LQ-ZFYdmeCNfnyCfQ3rNSzGA89RpKU0eMgSZ8kASF1WByqa62fghxCBJHcuF94-TBLwYqNuzH7n4-UlYEfNgGQM6o49dgKGHLQlQ"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Special Edition</p>
+<h3 class="font-headline text-lg font-bold">Oversized Spa Wrap</h3>
+<p class="font-body text-sm text-on-surface-variant">$135</p>
+</div>
+</article>
+</div>
+<!-- Pagination/Load More -->
+<div class="mt-24 flex flex-col items-center gap-6">
+<button class="bg-primary px-12 py-4 text-on-primary font-label text-[10px] uppercase tracking-[0.2em] hover:bg-primary-dim active:scale-95 transition-all">
+                    Explore All Textiles
+                </button>
+<div class="w-64 h-[1px] bg-outline-variant/30 relative">
+<div class="absolute left-0 top-0 h-full w-2/3 bg-secondary"></div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-800 bg-stone-950 dark:bg-black">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center px-12 py-16 w-full">
+<div class="mb-8 md:mb-0">
+<h2 class="text-xl font-['Noto_Serif'] text-white mb-4">Supri's Boutique</h2>
+<p class="text-stone-400 dark:text-stone-500 font-['Manrope'] text-xs tracking-wide max-w-xs">Elevating the everyday through architectural precision and timeless editorial design for the home.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 md:gap-16">
+<div class="flex flex-col gap-3">
+<h4 class="text-white text-[10px] uppercase tracking-widest font-bold">Customer Care</h4>
+<a class="text-stone-500 hover:text-white transition-colors font-['Manrope'] text-xs tracking-wide" href="#">Shipping</a>
+<a class="text-stone-500 hover:text-white transition-colors font-['Manrope'] text-xs tracking-wide" href="#">Care Guide</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-white text-[10px] uppercase tracking-widest font-bold">Legal</h4>
+<a class="text-stone-500 hover:text-white transition-colors font-['Manrope'] text-xs tracking-wide" href="#">Privacy</a>
+<a class="text-stone-500 hover:text-white transition-colors font-['Manrope'] text-xs tracking-wide" href="#">Terms</a>
+</div>
+</div>
+</div>
+<div class="px-12 pb-8 flex flex-col md:flex-row justify-between border-t border-stone-900 pt-8 gap-4">
+<p class="text-stone-400 dark:text-stone-500 font-['Manrope'] text-xs tracking-wide">© 2024 Supri's Boutique. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-stone-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined text-sm">language</span></a>
+<a class="text-stone-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,280 @@
+<!-- Home - Supri's Boutique -->
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Supri's Boutique | Collections</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-dim": "#535442",
+                    "inverse-on-surface": "#9e9c9c",
+                    "on-tertiary-container": "#5c5d4a",
+                    "tertiary-fixed": "#f5f5dc",
+                    "on-primary-container": "#525151",
+                    "secondary-container": "#ffe088",
+                    "on-primary-fixed": "#403f3f",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#323233",
+                    "surface": "#fcf9f8",
+                    "on-secondary-fixed": "#4e3d00",
+                    "error-dim": "#4e0309",
+                    "primary-dim": "#535252",
+                    "on-error-container": "#752121",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "surface-dim": "#dbdad9",
+                    "error": "#9f403d",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#666854",
+                    "tertiary-fixed-dim": "#e7e7ce",
+                    "on-surface-variant": "#5f5f5f",
+                    "surface-container": "#f0eded",
+                    "inverse-surface": "#0e0e0e",
+                    "secondary": "#745c00",
+                    "error-container": "#fe8983",
+                    "on-primary": "#faf7f6",
+                    "on-tertiary-fixed": "#494b39",
+                    "surface-variant": "#e4e2e2",
+                    "on-secondary-container": "#644f00",
+                    "on-error": "#fff7f6",
+                    "secondary-dim": "#665100",
+                    "surface-container-high": "#eae8e7",
+                    "on-secondary": "#fff8ef",
+                    "outline-variant": "#b2b2b1",
+                    "on-tertiary": "#fbfae1",
+                    "on-background": "#323233",
+                    "tertiary-container": "#f5f5dc",
+                    "primary-container": "#e5e2e1",
+                    "secondary-fixed-dim": "#f8d056",
+                    "background": "#fcf9f8",
+                    "surface-container-highest": "#e4e2e2",
+                    "outline": "#7b7b7a",
+                    "tertiary": "#5f604d",
+                    "primary": "#5f5e5e",
+                    "surface-bright": "#fcf9f8",
+                    "secondary-fixed": "#ffe088",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-low": "#f6f3f2",
+                    "on-secondary-fixed-variant": "#705900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .tonal-shift { transition: background-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface overflow-x-hidden selection:bg-secondary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-950/80 backdrop-blur-xl border-none">
+<div class="flex justify-between items-center px-8 py-6 w-full max-w-[1920px] mx-auto">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-bold font-['Noto_Serif'] text-stone-900 dark:text-stone-50 tracking-tight" href="index.html">Supri's Boutique</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-500 dark:text-stone-400 font-['Manrope'] uppercase tracking-widest text-[10px] hover:text-stone-900 dark:hover:text-stone-50 transition-colors duration-300" href="collections.html">Shop</a>
+<a class="text-stone-900 dark:text-stone-50 font-bold border-b border-stone-800 dark:border-stone-200 pb-1 font-['Manrope'] uppercase tracking-widest text-[10px]" href="collections.html">Collections</a>
+<a class="text-stone-500 dark:text-stone-400 font-['Manrope'] uppercase tracking-widest text-[10px] hover:text-stone-900 dark:hover:text-stone-50 transition-colors duration-300" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-stone-700 dark:text-stone-300 scale-102 active:scale-98 transition-transform">search</button>
+<button class="material-symbols-outlined text-stone-700 dark:text-stone-300 scale-102 active:scale-98 transition-transform" data-icon="shopping_bag">shopping_bag</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 max-w-[1920px] mx-auto">
+<!-- Header Section -->
+<header class="mb-16">
+<p class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary mb-4">Curated Essentials</p>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tight text-on-surface">Autumn Collections</h1>
+</header>
+<div class="flex flex-col lg:flex-row gap-16">
+<!-- Sidebar Filter -->
+<aside class="w-full lg:w-64 flex-shrink-0">
+<div class="sticky top-40 space-y-12">
+<!-- Categories -->
+<div>
+<h3 class="font-label text-[11px] font-bold uppercase tracking-widest mb-6 text-on-surface-variant">Categories</h3>
+<ul class="space-y-3">
+<li><a class="text-sm font-medium text-on-surface hover:text-secondary transition-colors block" href="#">New Arrivals</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-secondary transition-colors block" href="#">Outerwear</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-secondary transition-colors block" href="#">Knitwear</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-secondary transition-colors block" href="#">Accessories</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-secondary transition-colors block" href="#">Footwear</a></li>
+</ul>
+</div>
+<!-- Size -->
+<div>
+<h3 class="font-label text-[11px] font-bold uppercase tracking-widest mb-6 text-on-surface-variant">Size</h3>
+<div class="grid grid-cols-3 gap-2">
+<button class="border border-outline-variant/30 py-2 text-[10px] uppercase tracking-tighter hover:bg-on-surface hover:text-surface transition-all">XS</button>
+<button class="border border-outline-variant py-2 text-[10px] uppercase tracking-tighter bg-on-surface text-surface">S</button>
+<button class="border border-outline-variant/30 py-2 text-[10px] uppercase tracking-tighter hover:bg-on-surface hover:text-surface transition-all">M</button>
+<button class="border border-outline-variant/30 py-2 text-[10px] uppercase tracking-tighter hover:bg-on-surface hover:text-surface transition-all">L</button>
+<button class="border border-outline-variant/30 py-2 text-[10px] uppercase tracking-tighter hover:bg-on-surface hover:text-surface transition-all">XL</button>
+</div>
+</div>
+<!-- Color -->
+<div>
+<h3 class="font-label text-[11px] font-bold uppercase tracking-widest mb-6 text-on-surface-variant">Color Palette</h3>
+<div class="flex flex-wrap gap-3">
+<button class="w-6 h-6 bg-[#0E0E0E] ring-1 ring-offset-2 ring-outline-variant"></button>
+<button class="w-6 h-6 bg-[#5F5E5E]"></button>
+<button class="w-6 h-6 bg-[#745C00]"></button>
+<button class="w-6 h-6 bg-[#F5F5DC] border border-outline-variant/30"></button>
+<button class="w-6 h-6 bg-[#9E9C9C]"></button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<section class="flex-grow">
+<div class="flex justify-between items-end mb-8 border-b border-outline-variant/10 pb-4">
+<span class="font-label text-[10px] uppercase text-on-surface-variant">Showing 12 of 48 products</span>
+<button class="flex items-center gap-2 font-label text-[10px] uppercase tracking-widest text-on-surface">
+                        Sort by: Featured <span class="material-symbols-outlined text-xs">expand_more</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-y-16 gap-x-12">
+<!-- Product Card 1 -->
+<article class="group cursor-pointer" onclick="window.location.href='product-detail.html'">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Editorial fashion photography of a model wearing a high-end charcoal wool overcoat against a minimalist stone architecture background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxk42LksziFfCaOoPQHbIMLz87ccW8Qhw_1R7fFCr8RuZ7Iwb5Jqd8qyIS3RqolokK81MBdKbuiOzp8JfMp6gMfOdO6qvVDwqMKoTSS3LDVsRYy0bAEcjXRXOHTBNg6pZhuYe6qsXX-N9EVYlXNM9UY7Y9CdI4_S7Xa_AoiHsvLowbhNeRWIU3uhoJXig6rjYyF0odPaveXJrzor0Wd7vHyIh4tRgSa2AuydSNTXisVJtb7ybx0ikMcqmSCRnhHHBVWOHncqgJZs8"/>
+<div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-10 h-10 bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Outerwear</p>
+<h3 class="font-headline text-lg font-bold">Sculpted Wool Overcoat</h3>
+<p class="font-body text-sm text-on-surface-variant">$1,250</p>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="group cursor-pointer" onclick="window.location.href='product-detail.html'">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Close up shot of a luxurious black silk dress on a model in a high-fashion editorial pose with soft dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgnpYAMOMRNOmZXSUeAjNdG8d0IWmwcVkvADWoGydOBgDIIs7Asnt2lsYpHM6Ou0X2LdkdnwLvC30B0SVL7sS7bu7TMyh4LBDagCAHiLK2y2zep6qXdhe3dXBuAsR7VKqt8jdiGBgSYc2b3CoClC7X2cZeBVlUgaSnoULtevEhEubiy6Xt2bStxmP2pkQu1Cq5gv4gTPgg8qnCawthQsoE7AVdfhifC9pH5oLRgK_tUqUjGwFJwwGGm10d-Jb_fLl0_ZRHKfNFUkA"/>
+<div class="absolute top-4 left-4 bg-primary px-3 py-1">
+<span class="font-label text-[9px] uppercase text-on-primary tracking-widest">Limited Edition</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Dresses</p>
+<h3 class="font-headline text-lg font-bold">Liquid Silk Slip</h3>
+<p class="font-body text-sm text-on-surface-variant">$890</p>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="group cursor-pointer lg:mt-12">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Editorial fashion of a model wearing cream colored oversized knitwear and wide leg trousers standing in an art gallery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRTLN6Q6OHKphB5cCI8X8GZorJTA4EegcJDZwFu1OKMvCtPz3taTkCgnYjgfLTMyo665GJ9Hd9ByBeh0vAjgcJQX_PmR_sq-zuudq2_udN2he2tRuoUUxEVWEeXbXvuzYr6DizbxkCRO__-lUD9-RjDnYzcHXaEuH9-MEgyJUuX88UGAjiK8Udgtv0172F-f3ZoevevuvuHchaiRWoI1328J60ys8EmZ5aTxLHZ4wOyd6mRK6TgaraVIEAg-rKKDciIF9Wf5qdryk"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Knitwear</p>
+<h3 class="font-headline text-lg font-bold">Cashmere Turtleneck</h3>
+<p class="font-body text-sm text-on-surface-variant">$550</p>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Sophisticated female model wearing an structured beige blazer and minimal jewelry in a bright sun-drenched studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3qTF-zQcQKLzRTLQ8e3uEx1pgAnvoidabVQiTb4dweu799w2l-YyxVM23eUnmcszNxksXVnod4fpfatD2BIfwd3E8sgUH2X-PTr_hM_w6iHgEHBYaPiqKJRMpuOKhmpVhrJ8w0tcwlHuOdFtrcd1ZpvMigGbU8-qJcWiqOuwzLOkWTRjIpen7D_3vW-Uhn95F78QajK4tsfpJSLE221pUXKI03rPowa_UqL00ze9DtfCe4t3bbUjnjJ-692YSumZfdItdua5txWI"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Suits</p>
+<h3 class="font-headline text-lg font-bold">The Signature Blazer</h3>
+<p class="font-body text-sm text-on-surface-variant">$950</p>
+</div>
+</article>
+<!-- Product Card 5 -->
+<article class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Stylized fashion layout of luxury leather accessories and shoes on a neutral stone background with harsh sunlight shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-8S6Dba-841w4K7FGwmAra1sLyTbL5NuXAl5-pSIvqSAYR3e_76ZAz_ewn-z1YkZVYUvNXojiz2PP3PhRxIypTqLDuCoJ_Fr0fKUaJQlWkGSouXD2bYSf4wvT60axtlVi_3gAqVOiUMiSYsw5qQI3TRVwL6ZTaoHu0LPoGmOHYlpi6Bwrd05O0BK3KAGifNwXT24oBGgxMQt77DG-WARyPXbv4-VSIMOkQABiB69UAendAb8tU3GhM7Er_vQOrF2m1vIBXSBKrMw"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Accessories</p>
+<h3 class="font-headline text-lg font-bold">Toscana Leather Tote</h3>
+<p class="font-body text-sm text-on-surface-variant">$1,400</p>
+</div>
+</article>
+<!-- Product Card 6 -->
+<article class="group cursor-pointer lg:-mt-12">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-6 relative">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Full body shot of a model in high fashion avant garde pleated yellow dress against a stark white wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1hNsxGPmEhbclacdqXXiQtxmczjqac1moiwX2biHI0oKYY6ykT8-pshZNQPdCs1Hkjltg88kP2fcy66gqvKcNk4ol2aKyr_C7dXRD-wZk_Epc6CUrvBZq9xl4kQnQPrwPiKvJTJxeWYnrjpzUXjewUonDAMioS63ojL-kJqAGdolAuGqH_-UM7bT9CswqDKMXsMNBaDlzg8EnPVcEcp6GdTi9l7CTwIWOU3sEvZHUAoK5803akLgO6KnlF_bqgkORtrrAF7Q5qCE"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary">Evening</p>
+<h3 class="font-headline text-lg font-bold">Aurelia Pleated Gown</h3>
+<p class="font-body text-sm text-on-surface-variant">$2,200</p>
+</div>
+</article>
+</div>
+<!-- Pagination/Load More -->
+<div class="mt-24 flex flex-col items-center gap-6">
+<button class="bg-primary px-12 py-4 text-on-primary font-label text-[10px] uppercase tracking-[0.2em] hover:bg-primary-dim active:scale-95 transition-all">
+                        Load More Designs
+                    </button>
+<div class="w-64 h-[1px] bg-outline-variant/30 relative">
+<div class="absolute left-0 top-0 h-full w-1/3 bg-secondary"></div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-800 bg-stone-950 dark:bg-black">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center px-12 py-16 w-full">
+<div class="mb-8 md:mb-0">
+<h2 class="text-xl font-['Noto_Serif'] text-white mb-4">Supri's Boutique</h2>
+<p class="text-stone-400 dark:text-stone-500 font-['Manrope'] text-xs tracking-wide max-w-xs">Elevating the everyday through architectural precision and timeless editorial design.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 md:gap-16">
+<div class="flex flex-col gap-3">
+<h4 class="text-white text-[10px] uppercase tracking-widest font-bold">Customer Care</h4>
+<a class="text-stone-500 hover:text-white transition-colors font-['Manrope'] text-xs tracking-wide" href="#">Shipping</a>
+<a class="text-stone-500 hover:text-white transition-colors font-['Manrope'] text-xs tracking-wide" href="#">Returns</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-white text-[10px] uppercase tracking-widest font-bold">Legal</h4>
+<a class="text-stone-500 hover:text-white transition-colors font-['Manrope'] text-xs tracking-wide" href="#">Privacy</a>
+<a class="text-stone-500 hover:text-white transition-colors font-['Manrope'] text-xs tracking-wide" href="#">Terms</a>
+</div>
+</div>
+</div>
+<div class="px-12 pb-8 flex flex-col md:flex-row justify-between border-t border-stone-900 pt-8 gap-4">
+<p class="text-stone-400 dark:text-stone-500 font-['Manrope'] text-xs tracking-wide">© 2024 Supri's Boutique. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-stone-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined text-sm">language</span></a>
+<a class="text-stone-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,254 @@
+<!-- original.png -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<title>Supri's Boutique | Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-dim": "#535442",
+                    "inverse-on-surface": "#9e9c9c",
+                    "on-tertiary-container": "#5c5d4a",
+                    "tertiary-fixed": "#f5f5dc",
+                    "on-primary-container": "#525151",
+                    "secondary-container": "#ffe088",
+                    "on-primary-fixed": "#403f3f",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#323233",
+                    "surface": "#fcf9f8",
+                    "on-secondary-fixed": "#4e3d00",
+                    "error-dim": "#4e0309",
+                    "primary-dim": "#535252",
+                    "on-error-container": "#752121",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "surface-dim": "#dbdad9",
+                    "error": "#9f403d",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#666854",
+                    "tertiary-fixed-dim": "#e7e7ce",
+                    "on-surface-variant": "#5f5f5f",
+                    "surface-container": "#f0eded",
+                    "inverse-surface": "#0e0e0e",
+                    "secondary": "#745c00",
+                    "error-container": "#fe8983",
+                    "on-primary": "#faf7f6",
+                    "on-tertiary-fixed": "#494b39",
+                    "surface-variant": "#e4e2e2",
+                    "on-secondary-container": "#644f00",
+                    "on-error": "#fff7f6",
+                    "secondary-dim": "#665100",
+                    "surface-container-high": "#eae8e7",
+                    "on-secondary": "#fff8ef",
+                    "outline-variant": "#b2b2b1",
+                    "on-tertiary": "#fbfae1",
+                    "on-background": "#323233",
+                    "tertiary-container": "#f5f5dc",
+                    "primary-container": "#e5e2e1",
+                    "secondary-fixed-dim": "#f8d056",
+                    "background": "#fcf9f8",
+                    "surface-container-highest": "#e4e2e2",
+                    "outline": "#7b7b7a",
+                    "tertiary": "#5f604d",
+                    "primary": "#5f5e5e",
+                    "surface-bright": "#fcf9f8",
+                    "secondary-fixed": "#ffe088",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-low": "#f6f3f2",
+                    "on-secondary-fixed-variant": "#705900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(252, 249, 248, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .satin-button {
+            background: linear-gradient(45deg, #5f5e5e, #535252);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav">
+<div class="flex justify-between items-center px-8 py-6 w-full max-w-[1920px] mx-auto">
+<div class="flex items-center gap-8">
+<a class="text-2xl font-bold font-headline text-stone-900 tracking-tight" href="index.html">Supri's Boutique</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-stone-900 font-bold border-b border-stone-800 pb-1 font-headline tracking-tight transition-colors duration-300" href="collections.html">Shop</a>
+<a class="text-stone-500 font-['Manrope'] uppercase tracking-widest text-[10px] hover:text-stone-900 transition-colors duration-300" href="collections.html">Collections</a>
+<a class="text-stone-500 font-['Manrope'] uppercase tracking-widest text-[10px] hover:text-stone-900 transition-colors duration-300" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:block relative">
+<span class="material-symbols-outlined absolute left-0 top-1/2 -translate-y-1/2 text-stone-400 text-sm">search</span>
+<input class="bg-transparent border-b border-outline-variant/30 pl-6 pr-2 py-1 text-[10px] tracking-widest focus:outline-none focus:border-secondary uppercase" placeholder="SEARCH" type="text"/>
+</div>
+<button class="scale-102 active:scale-98 transition-transform text-stone-700">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative w-full h-[921px] overflow-hidden flex items-center px-8 md:px-20">
+<div class="absolute inset-0 z-0">
+<img alt="Editorial fashion" class="w-full h-full object-cover" data-alt="A high-fashion model wearing an architectural silk gown standing against a minimalist beige concrete wall with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1U82SdAsTN2e9zc8ZbmG1XG-wO2MhGVtCzx1i3ILkYU2yr7spQabBW0PAm6cIi5aINSEjdNDJSCYeyGLwcIvYwZr7jNxWstGyiHu0gvfAN4NH45sAlhdi9xn_KN5WZDPunfmDMiFaOGeYBww9QclMu65Iok_15POGJnB0HKCm8Jl8zUoHWboDG57wBIpZYR-ZZ6eeMstob_7DJcTqwD525iOfQtYpiHXH8TmVcGrwTmidizfCSbutF50xsqSXXAOGUdadTWDiZuc"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<p class="font-label uppercase tracking-[0.3em] text-[10px] mb-4 text-on-surface">The Spring Equinox Collection</p>
+<h1 class="font-headline text-6xl md:text-8xl leading-tight mb-8 tracking-tighter text-on-surface">Modern <br/><span class="italic font-normal">Antiquity</span></h1>
+<div class="flex items-center gap-6">
+<a href="collections.html" class="satin-button text-on-primary px-10 py-4 font-label uppercase tracking-widest text-xs scale-102 active:scale-98 transition-all hover:opacity-90 inline-block">
+                        Explore Collection
+                    </a>
+<a class="font-label uppercase tracking-widest text-[10px] border-b border-on-surface pb-1 hover:text-secondary hover:border-secondary transition-colors" href="#">View Lookbook</a>
+</div>
+</div>
+</section>
+<!-- New Arrivals: Bento Grid Layout -->
+<section class="py-32 px-8 max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4">
+<h2 class="font-headline text-4xl tracking-tight">New Arrivals</h2>
+<p class="font-body text-outline max-w-sm text-sm">Curated silhouettes that redefine contemporary elegance. Each piece is crafted with meticulous attention to form and fiber.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Large Feature -->
+<div class="md:col-span-7 group">
+<a href="product-detail.html" class="block">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low">
+<img alt="Luxury coat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up of a premium wool camel-colored overcoat with clean lines draped over a model's shoulder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZu0FJMrlrcilRvXU2znYIkBqDY8W0KttkbCJpNn1rr5Z_s7-WZPRrtn7iyX85rBZjUsnZwnWybX7m1DyWNW3Q4Y1ox-nNM_GB4Rved2X5fgjEnEL7JvpiKp3HFbqrTbtcUIDEISJBPBvZ9Ds96SOvWxvp0EZ6Jg0ozPmM7VQUG4iyUyYozEieZWut27jxiQhWsJwvDpJA6GIsi0FRNsIDC77nFeRgP-gVQ_Cjuz9vrLqVokNv0nJ4wogGosNTFr-FKyvfpea6NX0"/>
+</div>
+</a>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<span class="font-label uppercase tracking-widest text-[10px] text-secondary">Outerwear</span>
+<h3 class="font-headline text-xl mt-1">Sculpted Wool Overcoat</h3>
+</div>
+<span class="font-body text-sm">$890</span>
+</div>
+</div>
+<!-- Secondary Column -->
+<div class="md:col-span-5 flex flex-col gap-12">
+<div class="group">
+<a href="product-detail.html" class="block">
+<div class="aspect-square overflow-hidden bg-surface-container-low">
+<img alt="Silk dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Ethereal white silk midi dress catching the breeze in a sun-drenched minimalist studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbw_9RSv7aQMidZgOgHsT2cvTdsb_syV9YcB14hFG9LOeV0bjxfPrR3mCNKrCzbBLUnRp8RpcbmWhjntwX11iguPZTxXLocgjUq7yA5xePkptARoD_Iw5a1COKn1wVFxA2GyCQ74BeKjBogMWxr9fdzevVhgeZgV8u5E_YU7AHxgcqNaU4YwVVeuRPEXiPUrRhwCp0GtNElZOg8hqGlHyvtr8wbLHf6YatUbscyp7ffHs58Hx-rNhO2HNMFQzyQhah5XYk0E_oEBM"/>
+</div>
+</a>
+<div class="mt-4 flex justify-between items-start">
+<h3 class="font-headline text-lg">Luminary Silk Midi</h3>
+<span class="font-body text-sm text-outline">$450</span>
+</div>
+</div>
+<div class="group pt-8 border-t border-outline-variant/20">
+<div class="aspect-[3/2] overflow-hidden bg-surface-container-low">
+<img alt="Jewelry" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Handcrafted gold sculptural earrings displayed on a dark obsidian stone with soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBtrQQhzbzcs01iti6x0DvVdOPrL3DJ19EtIo2mfwLVc0B0Qa0YpsbBS098oP0ZErJ3MNoknfIF4sdeIkD3lBiLY57qyLXN6j2aWoJOrUWVjOdf3Wc3hugD2z7j-GGY6g5_yCaRAYlCbnZRzkt7dV4GNrb6jZ1wdY3ZypH3T8Wbbvc_JV0FcheAhUaeZknGbrZot6NlEcTugSxkBALdlDQWzmMAf4uQiZRphRRo-AZhXEJK39TG6DUdmjkSqNozhynTSnIlhgob6Q"/>
+</div>
+<div class="mt-4 flex justify-between items-start">
+<h3 class="font-headline text-lg">Hammered Gold Arc</h3>
+<span class="font-body text-sm text-outline">$220</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Storytelling Section -->
+<section class="bg-surface-container-low py-32 px-8">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="order-2 md:order-1">
+<div class="relative inline-block">
+<img alt="Atelier" class="w-full aspect-[4/5] object-cover" data-alt="Interior of a luxury boutique atelier with minimal oak racks, neutral linen drapes, and warm spotlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJhY0GLQiawSdNsqNcSGChIB11sy5ISMeIsJa7hzJbRtVF7XxDzrUTsCt9YTwNw4NBEgHuQeK2558ucfAxWIBqhGFKjaWUEsQ8YpnvQzAJqW12jDK8w2p2uJuD8e6mHJD7RVYiBjEny-ajCAZci73wuxPpnlzi4L90UB9A2azpNs8ntvHL9whZhgYqcvjhEzJtqW51nmkNGaHq9v7bxKpwNs3260CWo5Ziuxtxj8T8b7FfaKlpy9xKYukuOnYNWoYvVxX8Naw8rSk"/>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-surface-container-lowest hidden md:block p-4">
+<img alt="Detail" class="w-full h-full object-cover" data-alt="Macro detail of high-quality fabric texture showing intricate weave and premium thread" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC40At1HoeFlqB9xoy5mMJmHDdjE8xARPm8C7PbKWZdju4mVBqWx6tXJyp14Y_ND8MdiTFlkmfIWhkLaenlO4ymX_NIFHibv3IIEPXvUE--rWwAq7CNwCbrratcH7aGBACNGauOENIpsuH9voD5kNfn9yT02cGfb4GaJkiCAySGO4UBeYTF3dHP6M_f6Tp1uYtLwrvE8S2qH1PKQ4YHCqQuqjn-vFLONWvZ1VBcR0APZKBPGH-x7miDndQsGTzlkJxro3AYXjVHD6E"/>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2 flex flex-col gap-8">
+<span class="font-label uppercase tracking-[0.4em] text-[10px] text-secondary">The Atelier Philosophy</span>
+<h2 class="font-headline text-5xl leading-tight">Slowly Crafted, <br/><span class="italic font-normal">Forever Cherished.</span></h2>
+<p class="font-body text-on-surface-variant leading-relaxed text-lg">
+                        At Supri’s Boutique, we believe luxury isn't a price point, but a process. We source rare textiles from family-run mills and collaborate with artisans who treat every seam as a masterpiece.
+                    </p>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                        Our collections are intentionally small, released with the rhythm of the seasons to ensure that every garment we create is worthy of your personal archive. No excess, no compromise—just pure, unadulterated craft.
+                    </p>
+<div class="pt-4">
+<button class="bg-primary text-on-primary px-12 py-4 text-xs uppercase tracking-widest hover:bg-primary-dim transition-colors">Our Origin Story</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Subscription -->
+<section class="py-40 px-8 text-center max-w-4xl mx-auto">
+<div class="mb-12">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" data-icon="mail">mail</span>
+<h2 class="font-headline text-4xl mb-4">The Atelier Letter</h2>
+<p class="font-body text-outline-variant max-w-md mx-auto italic">Join our inner circle for early access to private collections and editorial insights.</p>
+</div>
+<form class="flex flex-col md:flex-row gap-0 border-b border-outline-variant max-w-xl mx-auto pb-2 group focus-within:border-secondary transition-colors">
+<input class="flex-grow bg-transparent border-none font-label text-xs tracking-widest focus:ring-0 placeholder:text-outline-variant/50 uppercase py-4" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="font-label text-xs tracking-[0.2em] uppercase py-4 px-6 hover:text-secondary transition-colors" type="submit">Subscribe</button>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-950 text-stone-400 font-['Manrope'] text-xs tracking-wide w-full border-t border-stone-800">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center px-12 py-16 w-full max-w-[1920px] mx-auto">
+<div class="mb-12 md:mb-0">
+<h3 class="text-xl font-['Noto_Serif'] text-white mb-4">Supri's Boutique</h3>
+<p class="max-w-xs leading-relaxed opacity-60">Excellence in curation. Defining the modern silhouette with architectural precision and timeless materiality.</p>
+</div>
+<div class="grid grid-cols-2 md:flex gap-12 md:gap-24 uppercase tracking-widest text-[10px]">
+<div class="flex flex-col gap-4">
+<span class="text-white font-bold mb-2">Service</span>
+<a class="hover:text-white transition-colors" href="#">Shipping</a>
+<a class="hover:text-white transition-colors" href="#">Returns</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-white font-bold mb-2">Legal</span>
+<a class="hover:text-white transition-colors" href="#">Privacy</a>
+<a class="hover:text-white transition-colors" href="#">Terms</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-white font-bold mb-2">Follow</span>
+<a class="hover:text-white transition-colors" href="#">Instagram</a>
+<a class="hover:text-white transition-colors" href="#">Pinterest</a>
+</div>
+</div>
+</div>
+<div class="px-12 pb-12 opacity-40 text-[9px] uppercase tracking-[0.3em]">
+            © 2024 Supri's Boutique. All rights reserved.
+        </div>
+</footer>
+</body></html>
